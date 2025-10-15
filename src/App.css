@@ -1,0 +1,56 @@
+
+ .ml1{
+    margin-right: 50px;
+ font-family: "Pacifico", cursive;
+ font-weight:bolder;
+ font-size: large;
+ }
+a {
+  text-decoration: none;  
+  color: inherit;         
+  background: none;      
+  border: none;          
+  outline: none;        
+  cursor: pointer;        
+}
+.mlog{
+    margin-right: 70px;
+
+}
+.nav_bg{
+    background-color: #F9FAFB;
+}
+.main_body{
+    background-color:black;
+    background-size: cover;
+    text-align: justify;
+ font-family: Arial, Helvetica, sans-serif;
+
+}
+.cr{
+    width:100%;
+    height: 500 px;
+}
+.br{
+    border-radius: 10px;
+}
+ 
+.nav-link:hover{
+border: solid 2px;
+border-radius: 5px;
+border-color: darkgreen;
+font-weight: bolder;
+}
+@media (min-width: 992px) {
+  .carousel img {
+    height: 1200px;
+  }
+}
+
+@media (max-width: 991px) {
+  .mlog {
+    display: block;
+    margin-bottom: 10px;
+    margin-left: 230px;
+  }
+}
